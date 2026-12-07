@@ -9,5 +9,5 @@ services:
     dockerContext: .
     healthCheckPath: /_stcore/health
     autoDeploy: true
-    # Deploy from the deploy branch until it is merged into main. Change to main after the merge.
-    branch: deploy
+    # Deploy from main (the deploy branch was merged into main via PR #2).
+    branch: main
