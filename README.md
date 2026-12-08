@@ -27,5 +27,5 @@ See [RUN.md](RUN.md) for local setup, tests, Docker and deployment.
 | Yurov Yuriy | Deployment |
 | Radjabov Alisher | ML engineering |
 | Sattarov Sanjarbek | Evaluation, testing |
-| Sagintaeva Rigina | UI |
+| Sagintayeva Rigina | UI |
 | Jidilev Vladislav | Data preprocessing |
